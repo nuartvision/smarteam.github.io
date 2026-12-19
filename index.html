@@ -806,7 +806,7 @@
     <h3 data-i18n="res_fines_title">Kazne i rokovi</h3>
     <div class="deadline-box" style="margin:0">
       <p data-i18n="res_fines_summary">PRIORITY operatori: do 2,000,000 RSD (~€17,000) za pravna lica. IMPORTANT operatori: do 1,000,000 RSD (~€8,500). Odgovorna lica: do 50,000 RSD (~€425) + zabrana obavljanja funkcije.</p>
-      <p style="margin-top:8px" data-i18n="res_fines_deadline">Registracija: 90 dana nakon usvajanja podzakonskih akata. Akt bezbednosti: do aprila 2027. Godišnja provera usklađenosti.</p>
+      <p style="margin-top:8px" data-i18n="res_fines_deadline">Registracija: 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9). Akt bezbednosti: do aprila 2027. Godišnja provera usklađenosti.</p>
     </div>
   </div>
 
@@ -853,14 +853,14 @@
   <div class="faq-item">
     <div class="faq-q" onclick="toggleFaq(this)" data-i18n="faq_q6">Kako da se registrujem kao operator?</div>
     <div class="faq-a">
-      <p data-i18n="faq_a6">Registracija se vrši preko portala Ministarstva informisanja i telekomunikacija (MIT) u roku od 90 dana od usvajanja podzakonskih akata. Potrebno je dostaviti podatke o organizaciji, ICT sistemima i kategoriji (Priority ili Important).</p>
+      <p data-i18n="faq_a6">Registracija se vrši preko portala Ministarstva informisanja i telekomunikacija (MIT) u roku od 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9 st. 4–5 ZIB), odnosno 90 dana od uspostavljanja IKT sistema. Potrebno je dostaviti podatke o organizaciji, ICT sistemima i kategoriji (Priority ili Important).</p>
     </div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q" onclick="toggleFaq(this)" data-i18n="faq_q7">Kada sve treba da bude gotovo?</div>
     <div class="faq-a">
-      <p data-i18n="faq_a7">Zakon je stupio na snagu 31.10.2025. Rok iz člana 54 za donošenje podzakonskih akata istekao je 31.10.2026; do sada su usvojena tri akta (jul 2026, 28.10.2026, 18.12.2026), ostali se očekuju. Nakon usvajanja svih akata: 90 dana za registraciju, april 2027. za Akt bezbednosti ICT sistema, i godišnje provere usklađenosti.</p>
+      <p data-i18n="faq_a7">Zakon je stupio na snagu 31.10.2025. Rok iz člana 54 za donošenje podzakonskih akata istekao je 31.10.2026; do sada su usvojena tri akta (jul 2026, 28.10.2026, 18.12.2026), ostali se očekuju. Registracija: 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9 st. 4–5), odnosno 90 dana od uspostavljanja IKT sistema; april 2027. za Akt bezbednosti ICT sistema; godišnje provere usklađenosti.</p>
     </div>
   </div>
 
@@ -936,7 +936,7 @@ const LANG = {
     result_none_title: '✅ Verovatno ne podležete',
     result_none_desc: 'Na osnovu vaših odgovora, vaša organizacija verovatno NE podleže ZIB 2025. Preporučujemo periodičnu proveru pošto se propisi mogu proširiti.',
     // Checklist
-    check_register: 'Registrujte se u registar operatora ICT sistema (u roku od 90 dana od usvajanja podzakonskih akata)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Portal MIT</a>',
+    check_register: 'Registrujte se u registar operatora ICT sistema (u roku od 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije, čl. 9)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Portal MIT</a>',
     check_risk: 'Izradite procenu rizika za vaše ICT sisteme<br><a href="https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2025/91/5/reg" target="_blank" style="color:var(--accent);font-size:13px">→ PIS — tekst ZIB 2025</a>',
     check_act: 'Doneti Akt bezbednosti ICT sistema (do aprila 2027)<br><a href="https://www.ratel.rs/uploads/documents/pdf_documents/documents/CERT/Model%20Akta%20o%20bezbednosti%20IKT%20sistema%20v.1.0.docx" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Model akta</a>',
     check_measures: 'Implementirajte 28 mera zaštite (tehničke, operativne, organizacione, fizičke)<br><a href="https://www.ratel.rs/sr/podzakonski-akti-informaciona-bezbednost" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Podzakonski akti</a>',
@@ -947,7 +947,7 @@ const LANG = {
     check_audit: 'Osigurajte mogućnost inspekcije od strane MIT / Office for Information Security<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — Sektor za inspekcijski nadzor</a>',
     // Deadline box
     deadline_title: '📅 Ključni rokovi',
-    deadline_text: 'Zakon je stupio na snagu 31.10.2025. Tri podzakonska akta usvojena (jul 2026, 28.10.2026, 18.12.2026).<br><br>• <strong>90 dana</strong> nakon usvajanja podzakonskih akata — registracija<br>• <strong>April 2027</strong> — Akt bezbednosti ICT sistema<br>• <strong>Godišnje</strong> — Provera usklađenosti',
+    deadline_text: 'Zakon je stupio na snagu 31.10.2025. Tri podzakonska akta usvojena (jul 2026, 28.10.2026, 18.12.2026).<br><br>• <strong>90 dana</strong> od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9) — registracija<br>• <strong>April 2027</strong> — Akt bezbednosti ICT sistema<br>• <strong>Godišnje</strong> — Provera usklađenosti',
     // Fines box
     fines_title: '💰 Kazne',
     fines_text_priority: 'Za PRIORITY operatore: do <strong>2,000,000 RSD (~€17,000)</strong> za pravna lica, do <strong>50,000 RSD (~€425)</strong> za odgovorna lica + privremena zabrana obavljanja funkcije.',
@@ -1005,7 +1005,7 @@ const LANG = {
     cert_transition_note: '⏳ Prelazna obaveza (čl. 13–14 Pravilnika, SG 103/2026): već registrovanim posebnim CERT-ovima Nacionalni CERT upućuje zahtev za dopunu podataka — rok 30–90 dana; u slučaju neizvršenja sledi dodatnih 15 dana i provera usklađenosti.',
     res_fines_title: 'Kazne i rokovi',
     res_fines_summary: 'PRIORITY operatori: do 2,000,000 RSD (~€17,000) za pravna lica. IMPORTANT operatori: do 1,000,000 RSD (~€8,500). Odgovorna lica: do 50,000 RSD (~€425) + zabrana obavljanja funkcije.',
-    res_fines_deadline: 'Registracija: 90 dana nakon usvajanja podzakonskih akata. Akt bezbednosti: do aprila 2027. Godišnja provera usklađenosti.',
+    res_fines_deadline: 'Registracija: 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9). Akt bezbednosti: do aprila 2027. Godišnja provera usklađenosti.',
     res_dc_title: 'Gde hostovati podatke u Srbiji — data centri',
 dc_h_objekat: 'Objekat',
     dc_h_operator: 'Operator / vlasnik',
@@ -1027,8 +1027,8 @@ dc_h_objekat: 'Objekat',
     faq_a3: 'Za PRIORITY operatore: kazne do 2,000,000 RSD (~€17,000) za pravna lica i do 50,000 RSD (~€425) za odgovorna lica, uz mogućnost privremene zabrane obavljanja funkcije. Za IMPORTANT operatore: do 1,000,000 RSD (~€8,500). Takođe, inspekcijski nadzor sprovodi MIT / Office for Information Security.',
     faq_a4: 'Zakon zahteva uspostavljanje sistema za monitoring i reagovanje na incidente. To može biti interni SOC (Security Operations Center) ili eksterni MSSP (Managed Security Service Provider). Izbor zavisi od veličine i složenosti vaše organizacije.',
     faq_a5: 'ZIB 2025 propisuje 28 mera zaštite koje pokrivaju: upravljanje rizicima, politike bezbednosti, kontrolu pristupa, kriptografiju, sigurnost mreže, upravljanje ranjivostima, bezbednost ljudskih resursa, fizičku bezbednost, upravljanje incidentima, kontinuitet poslovanja i bezbednost lanca snabdevanja.',
-    faq_a6: 'Registracija se vrši preko portala Ministarstva informisanja i telekomunikacija (MIT) u roku od 90 dana od usvajanja podzakonskih akata. Potrebno je dostaviti podatke o organizaciji, ICT sistemima i kategoriji (Priority ili Important).',
-    faq_a7: 'Zakon je stupio na snagu 31.10.2025. Rok iz člana 54 za donošenje podzakonskih akata istekao je 31.10.2026; do sada su usvojena tri akta (jul 2026, 28.10.2026, 18.12.2026), ostali se očekuju. Nakon usvajanja svih akata: 90 dana za registraciju, april 2027. za Akt bezbednosti ICT sistema, i godišnje provere usklađenosti.',
+    faq_a6: 'Registracija se vrši preko portala Ministarstva informisanja i telekomunikacija (MIT) u roku od 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9 st. 4–5 ZIB), odnosno 90 dana od uspostavljanja IKT sistema. Potrebno je dostaviti podatke o organizaciji, ICT sistemima i kategoriji (Priority ili Important).',
+    faq_a7: 'Zakon je stupio na snagu 31.10.2025. Rok iz člana 54 za donošenje podzakonskih akata istekao je 31.10.2026; do sada su usvojena tri akta (jul 2026, 28.10.2026, 18.12.2026), ostali se očekuju. Registracija: 90 dana od usvajanja pravilnika Ministarstva o sadržaju i strukturi Evidencije (čl. 9 st. 4–5), odnosno 90 dana od uspostavljanja IKT sistema; april 2027. za Akt bezbednosti ICT sistema; godišnje provere usklađenosti.',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Zašto Srbija harmonizuje svoj zakon sa EU NIS2?',
     faq_a8: 'Srbija je od 2012. godine kandidat za članstvo u Evropskoj uniji i obavezna je da usklađuje svoje zakonodavstvo sa EU pravnim tekovinama (<em>acquis communautaire</em>). Pored toga, Srbija je članica Energetske zajednice i drugih međunarodnih tela koja zahtevaju usklađivanje sa EU regulativom. NIS2 direktiva (EU 2022/2555) zamenjuje raniju NIS direktivu iz 2016. godine. ZIB 2025 je srpski ekvivalent ove direktive — stupio je na snagu 31. oktobra 2025. i primenjuje se od 1. januara 2027.',
@@ -1090,7 +1090,7 @@ dc_h_objekat: 'Objekat',
     result_none_title: '✅ Вероватно не подлежете',
     result_none_desc: 'На основу ваших одговора, ваша организација вероватно НЕ подлеже ZIB 2025. Препоручујемо периодичну проверу пошто се прописи могу проширити.',
     // Checklist
-    check_register: 'Региструјте се у регистар оператора ICT система (у року од 90 дана од усвајања подзаконских аката)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Портал MIT</a>',
+    check_register: 'Региструјте се у регистар оператора ICT система (у року од 90 дана од усвајања правилника Министарства о садржају и структури Евиденције, чл. 9)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Портал MIT</a>',
     check_risk: 'Израдите процену ризика за ваше ICT системе<br><a href="https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2025/91/5/reg" target="_blank" style="color:var(--accent);font-size:13px">→ PIS — текст ZIB 2025</a>',
     check_act: 'Донети Акт безбедности ICT система (до априла 2027)<br><a href="https://www.ratel.rs/uploads/documents/pdf_documents/documents/CERT/Model%20Akta%20o%20bezbednosti%20IKT%20sistema%20v.1.0.docx" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Модел акта</a>',
     check_measures: 'Имплементирајте 28 мера заштите (техничке, оперативне, организационе, физичке)<br><a href="https://www.ratel.rs/sr/podzakonski-akti-informaciona-bezbednost" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Подзаконски акти</a>',
@@ -1101,7 +1101,7 @@ dc_h_objekat: 'Objekat',
     check_audit: 'Осигурајте могућност инспекције од стране MIT / Office for Information Security<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — Сектор за инспекцијски надзор</a>',
     // Deadline box
     deadline_title: '📅 Кључни рокови',
-    deadline_text: 'Закон је ступио на снагу 31.10.2025. Три подзаконска акта усвојена (jul 2026, 28.10.2026, 18.12.2026).<br><br>• <strong>90 дана</strong> након усвајања подзаконских аката — регистрација<br>• <strong>Април 2027</strong> — Акт безбедности ICT система<br>• <strong>Годишње</strong> — Провера усклађености',
+    deadline_text: 'Закон је ступио на снагу 31.10.2025. Три подзаконска акта усвојена (jul 2026, 28.10.2026, 18.12.2026).<br><br>• <strong>90 дана</strong> од усвајања правилника Министарства о садржају и структури Евиденције (чл. 9) — регистрација<br>• <strong>Април 2027</strong> — Акт безбедности ICT система<br>• <strong>Годишње</strong> — Провера усклађености',
     // Fines box
     fines_title: '💰 Казне',
     fines_text_priority: 'За PRIORITY операторе: до <strong>2,000,000 RSD (~€17,000)</strong> за правна лица, до <strong>50,000 RSD (~€425)</strong> за одговорна лица + привремена забрана обављања функције.',
@@ -1156,7 +1156,7 @@ dc_h_objekat: 'Objekat',
     cert_transition_note: '⏳ Прелазна обавеза (чл. 13–14 Правилника, СГ 103/2026): већ регистрованим посебним ЦЕРТ-овима Национални ЦЕРТ упућује захтев за допуну података — рок 30–90 дана; у случају неизвршења следи додатних 15 дана и провера усклађености.',
     res_fines_title: 'Казне и рокови',
     res_fines_summary: 'PRIORITY оператори: до 2,000,000 RSD (~€17,000) за правна лица. IMPORTANT оператори: до 1,000,000 RSD (~€8,500). Одговорна лица: до 50,000 RSD (~€425) + забрана обављања функције.',
-    res_fines_deadline: 'Регистрација: 90 дана након усвајања подзаконских аката. Акт безбедности: до априла 2027. Годишња провера усклађености.',
+    res_fines_deadline: 'Регистрација: 90 дана од усвајања правилника Министарства о садржају и структури Евиденције (чл. 9). Акт безбедности: до априла 2027. Годишња провера усклађености.',
     res_dc_title: 'Где хостовати податке у Србији — дата центри',
 dc_h_objekat: 'Објекат',
     dc_h_operator: 'Оператор / власник',
@@ -1177,8 +1177,8 @@ dc_h_objekat: 'Објекат',
     faq_a3: 'За PRIORITY операторе: казне до 2,000,000 RSD (~€17,000) за правна лица и до 50,000 RSD (~€425) за одговорна лица, уз могућност привремене забране обављања функције. За IMPORTANT операторе: до 1,000,000 RSD (~€8,500).',
     faq_a4: 'Закон захтева успостављање система за мониторинг и реаговање на инциденте. То може бити интерни SOC (Security Operations Center) или екстерни MSSP (Managed Security Service Provider).',
     faq_a5: 'ZIB 2025 прописује 28 мера заштите које покривају: управљање ризицима, политике безбедности, контролу приступа, криптографију, сигурност мреже, управљање рањивостима, безбедност људских ресурса, физичку безбедност, управљање инцидентима, континуитет пословања и безбедност ланца снабдевања.',
-    faq_a6: 'Регистрација се врши преко портала Министарства информисања и телекомуникација (MIT) у року од 90 дана од усвајања подзаконских аката.',
-    faq_a7: 'Закон је ступио на снагу 31.10.2025. Рок из члана 54 за доношење подзаконских аката истекао је 31.10.2026; до сада су усвојена три акта (jul 2026, 28.10.2026, 18.12.2026), остали се очекују. Након усвајања свих аката: 90 дана за регистрацију, април 2027. за Акт безбедности ICT система.',
+    faq_a6: 'Регистрација се врши преко портала Министарства информисања и телекомуникација (MIT) у року од 90 дана од усвајања правилника Министарства о садржају и структури Евиденције (чл. 9 ст. 4–5 ZIB), односно 90 дана од успостављања ICT система.',
+    faq_a7: 'Закон је ступио на снагу 31.10.2025. Рок из члана 54 за доношење подзаконских аката истекао је 31.10.2026; до сада су усвојена три акта (jul 2026, 28.10.2026, 18.12.2026), остали се очекују. Регистрација: 90 дана од усвајања правилника Министарства о садржају и структури Евиденције (чл. 9 ст. 4–5), односно 90 дана од успостављања ICT система; април 2027. за Акт безбедности ICT система.',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Зашто Србија хармонизује свој закон са ЕУ NIS2?',
     faq_a8: 'Србија је од 2012. године кандидат за чланство у Европској унији и обавезна је да усклађује своје законодавство са ЕУ правним тековинама (<em>acquis communautaire</em>). Поред тога, Србија је чланица Енергетске заједнице и других међународних тела која захтевају усклађивање са ЕУ регулативом. NIS2 директива (ЕУ 2022/2555) замењује ранију NIS директиву из 2016. године. ZIB 2025 је српски еквивалент ове директиве — ступио је на снагу 31. октобра 2025. и примењује се од 1. јануара 2027.',
@@ -1221,7 +1221,7 @@ dc_h_objekat: 'Објекат',
     result_maybe_desc: 'На основе ваших ответов, ваша организация ВОЗМОЖНО подпадает под ZIB 2025. Рекомендуем консультацию с юристом.',
     result_none_title: '✅ Вероятно не подпадаете',
     result_none_desc: 'На основе ваших ответов, ваша организация, вероятно, НЕ подпадает под ZIB 2025. Рекомендуем периодически проверять, так как регулирование может расширяться.',
-    check_register: 'Зарегистрируйтесь в реестре операторов ICT-систем (в течение 90 дней после принятия подзаконных актов)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Портал MIT</a>',
+    check_register: 'Зарегистрируйтесь в реестре операторов ICT-систем (в течение 90 дней после принятия Правилника Министерства о содержании и структуре Эвиденции, ст. 9)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ Портал MIT</a>',
     check_risk: 'Проведите оценку рисков для ваших ICT-систем<br><a href="https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2025/91/5/reg" target="_blank" style="color:var(--accent);font-size:13px">→ PIS — текст ZIB 2025</a>',
     check_act: 'Примите Акт безопасности ICT-систем (до апреля 2027)<br><a href="https://www.ratel.rs/uploads/documents/pdf_documents/documents/CERT/Model%20Akta%20o%20bezbednosti%20IKT%20sistema%20v.1.0.docx" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Модель акта</a>',
     check_measures: 'Внедрите 28 мер защиты (технические, операционные, организационные, физические)<br><a href="https://www.ratel.rs/sr/podzakonski-akti-informaciona-bezbednost" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Подзаконные акты</a>',
@@ -1231,7 +1231,7 @@ dc_h_objekat: 'Објекат',
     check_compliance: 'Проводите ежегодную проверку соответствия (compliance check)<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — контрольные листы и отчёт</a>',
     check_audit: 'Обеспечьте возможность инспекции со стороны MIT / Office for Information Security<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — Сектор инспекц. надзора</a>',
     deadline_title: '📅 Ключевые сроки',
-    deadline_text: 'Закон вступил в силу 31.10.2025. Приняты три подзаконных акта (июль 2026, 28.10.2026 и 18.12.2026).<br><br>• <strong>90 дней</strong> после принятия подзаконных актов — регистрация<br>• <strong>Апрель 2027</strong> — Акт безопасности ICT-систем<br>• <strong>Ежегодно</strong> — Проверка соответствия',
+    deadline_text: 'Закон вступил в силу 31.10.2025. Приняты три подзаконных акта (июль 2026, 28.10.2026 и 18.12.2026).<br><br>• <strong>90 дней</strong> после принятия Правилника Министерства о содержании и структуре Эвиденции (ст. 9) — регистрация<br>• <strong>Апрель 2027</strong> — Акт безопасности ICT-систем<br>• <strong>Ежегодно</strong> — Проверка соответствия',
     fines_title: '💰 Штрафы',
     fines_text_priority: 'Для PRIORITY операторов: до <strong>2,000,000 RSD (~€17,000)</strong> для юрлиц, до <strong>50,000 RSD (~€425)</strong> для должностных лиц + временный запрет на управление.',
     fines_text_important: 'Для IMPORTANT операторов: до <strong>1,000,000 RSD (~€8,500)</strong> для юрлиц, до <strong>50,000 RSD (~€425)</strong> для должностных лиц.',
@@ -1285,7 +1285,7 @@ dc_h_objekat: 'Објекат',
     cert_transition_note: '⏳ Переходная обязанность (ст. 13–14 Правилника, СГ 103/2026): уже зарегистрированным особым CERT-ам Национальный CERT направляет запрос на дополнение данных — срок 30–90 дней; при неисполнении — ещё 15 дней и проверка соответствия.',
     res_fines_title: 'Штрафы и сроки',
     res_fines_summary: 'PRIORITY: до 2,000,000 RSD (~€17,000) для юрлиц. IMPORTANT: до 1,000,000 RSD (~€8,500). Должностные лица: до 50,000 RSD (~€425) + запрет на управление.',
-    res_fines_deadline: 'Регистрация: 90 дней после принятия подзаконных актов. Акт безопасности: до апреля 2027. Ежегодная проверка.',
+    res_fines_deadline: 'Регистрация: 90 дней после принятия Правилника Министерства о содержании и структуре Эвиденции (ст. 9). Акт безопасности: до апреля 2027. Ежегодная проверка.',
     res_dc_title: 'Где размещать данные в Сербии — дата-центры',
 dc_h_objekat: 'Объект',
     dc_h_operator: 'Оператор / владелец',
@@ -1306,8 +1306,8 @@ dc_h_objekat: 'Объект',
     faq_a3: 'Для PRIORITY: до 2,000,000 RSD (~€17,000) для юрлиц и до 50,000 RSD (~€425) для должностных лиц + возможный запрет на управление. Для IMPORTANT: до 1,000,000 RSD (~€8,500). Надзор осуществляет MIT / Office for Information Security.',
     faq_a4: 'Закон требует создания системы мониторинга и реагирования на инциденты. Это может быть внутренний SOC или внешний MSSP.',
     faq_a5: 'ZIB 2025 устанавливает 28 мер защиты: управление рисками, политики безопасности, контроль доступа, криптография, безопасность сетей, управление уязвимостями, безопасность персонала, физическая безопасность, управление инцидентами, непрерывность бизнеса, безопасность цепочки поставок.',
-    faq_a6: 'Регистрация через портал Министерства информации и телекоммуникаций (MIT) в течение 90 дней после принятия подзаконных актов.',
-    faq_a7: 'Закон вступил в силу 31.10.2025. Срок из статьи 54 на принятие подзаконных актов истёк 31.10.2026; на сегодня приняты три акта (июль 2026, 28.10.2026, 18.12.2026), остальные ожидаются. После принятия всех актов: 90 дней на регистрацию, апрель 2027 — Акт безопасности ICT-систем, ежегодные проверки соответствия.',
+    faq_a6: 'Регистрация через портал Министерства информации и телекоммуникаций (MIT) в течение 90 дней после принятия Правилника Министерства о содержании и структуре Эвиденции (ст. 9, ч. 4–5 ZIB), либо 90 дней с момента ввода ICT-системы в эксплуатацию.',
+    faq_a7: 'Закон вступил в силу 31.10.2025. Срок из статьи 54 на принятие подзаконных актов истёк 31.10.2026; на сегодня приняты три акта (июль 2026, 28.10.2026, 18.12.2026), остальные ожидаются. Регистрация: 90 дней после принятия Правилника Министерства о содержании и структуре Эвиденции (ст. 9, ч. 4–5), либо 90 дней с момента ввода ICT-системы в эксплуатацию; апрель 2027 — Акт безопасности ICT-систем; ежегодные проверки соответствия.',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Почему Сербия гармонизирует свой закон с EU NIS2?',
     faq_a8: 'Сербия является кандидатом на вступление в ЕС с 2012 года и обязана гармонизировать своё законодательство с правовыми нормами ЕС (<em>acquis communautaire</em>). Кроме того, Сербия — член Энергетического сообщества (Energy Community) и других международных организаций, требующих соответствия нормам ЕС. Директива NIS2 (EU 2022/2555) заменяет предыдущую директиву NIS от 2016 года. ZIB 2025 — сербский эквивалент этой директивы: вступил в силу 31 октября 2025 года, применяется с 1 января 2027 года.',
@@ -1350,7 +1350,7 @@ dc_h_objekat: 'Объект',
     result_maybe_desc: 'Based on your answers, your organization MAY be subject to ZIB 2025. We recommend consulting a legal advisor.',
     result_none_title: '✅ Likely not in scope',
     result_none_desc: 'Based on your answers, your organization is likely NOT subject to ZIB 2025. We recommend periodic review as regulations may expand.',
-    check_register: 'Register in the ICT system operator registry (within 90 days of bylaw adoption)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT registration portal</a>',
+    check_register: 'Register in the ICT system operator registry (within 90 days of the Ministry rulebook on the content and structure of the Evidencija, Art. 9)<br><a href="https://mit.gov.rs/tekst/sr/180/upis-u-evidenciju-operatora-ikt-sistema-od-posebnog-znacaja.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT registration portal</a>',
     check_risk: 'Conduct a risk assessment for your ICT systems<br><a href="https://www.pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2025/91/5/reg" target="_blank" style="color:var(--accent);font-size:13px">→ PIS — ZIB 2025 full text</a>',
     check_act: 'Adopt an ICT System Security Act (by April 2027)<br><a href="https://www.ratel.rs/uploads/documents/pdf_documents/documents/CERT/Model%20Akta%20o%20bezbednosti%20IKT%20sistema%20v.1.0.docx" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — Model Act</a>',
     check_measures: 'Implement 28 security measures (technical, operational, organizational, physical)<br><a href="https://www.ratel.rs/sr/podzakonski-akti-informaciona-bezbednost" target="_blank" style="color:var(--accent);font-size:13px">→ RATEL — By-laws</a>',
@@ -1360,7 +1360,7 @@ dc_h_objekat: 'Объект',
     check_compliance: 'Conduct annual compliance checks<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — checklists & annual report</a>',
     check_audit: 'Ensure inspectability by MIT / Office for Information Security<br><a href="https://mit.gov.rs/tekst/sr/702/sektor-za-informaciono-drustvo-i-informacionu-bezbednost.php" target="_blank" style="color:var(--accent);font-size:13px">→ MIT — Inspection sector</a>',
     deadline_title: '📅 Key Deadlines',
-    deadline_text: 'The law entered into force on 31.10.2025. Three implementing bylaws adopted (Jul 2026, 28 Oct 2026 and 18 Dec 2026).<br><br>• <strong>90 days</strong> after bylaw adoption — registration<br>• <strong>April 2027</strong> — ICT System Security Act<br>• <strong>Annual</strong> — Compliance checks',
+    deadline_text: 'The law entered into force on 31.10.2025. Three implementing bylaws adopted (Jul 2026, 28 Oct 2026 and 18 Dec 2026).<br><br>• <strong>90 days</strong> after the Evidencija rulebook (Art. 9) — registration<br>• <strong>April 2027</strong> — ICT System Security Act<br>• <strong>Annual</strong> — Compliance checks',
     fines_title: '💰 Penalties',
     fines_text_priority: 'For PRIORITY operators: up to <strong>2,000,000 RSD (~€17,000)</strong> for legal entities, up to <strong>50,000 RSD (~€425)</strong> for responsible individuals + temporary prohibition of management functions.',
     fines_text_important: 'For IMPORTANT operators: up to <strong>1,000,000 RSD (~€8,500)</strong> for legal entities, up to <strong>50,000 RSD (~€425)</strong> for responsible individuals.',
@@ -1414,7 +1414,7 @@ dc_h_objekat: 'Объект',
     cert_transition_note: '⏳ Transitional obligation (Art. 13–14 of the Rulebook, OG 103/2026): National CERT sends already registered special CERTs a request to supplement their data — deadline 30–90 days; failure adds 15 days and a compliance review.',
     res_fines_title: 'Penalties & Deadlines',
     res_fines_summary: 'PRIORITY operators: up to 2,000,000 RSD (~€17,000) for legal entities. IMPORTANT operators: up to 1,000,000 RSD (~€8,500). Officials: up to 50,000 RSD (~€425) + potential management ban.',
-    res_fines_deadline: 'Registration: 90 days after bylaw adoption. ICT Security Act: by April 2027. Annual compliance checks.',
+    res_fines_deadline: 'Registration: 90 days after the Evidencija rulebook (Art. 9). ICT Security Act: by April 2027. Annual compliance checks.',
     res_dc_title: 'Where to host data in Serbia — data centres',
 dc_h_objekat: 'Facility',
     dc_h_operator: 'Operator / owner',
@@ -1435,8 +1435,8 @@ dc_h_objekat: 'Facility',
     faq_a3: 'For PRIORITY operators: fines up to 2,000,000 RSD (~€17,000) for legal entities and up to 50,000 RSD (~€425) for officials, plus potential management ban. For IMPORTANT operators: up to 1,000,000 RSD (~€8,500).',
     faq_a4: 'The law requires an incident monitoring and response system. This can be an in-house SOC or an external MSSP, depending on your organization\'s size and complexity.',
     faq_a5: 'ZIB 2025 mandates 28 security measures covering: risk management, security policies, access control, cryptography, network security, vulnerability management, HR security, physical security, incident management, business continuity, and supply chain security.',
-    faq_a6: 'Registration is done via the Ministry of Information and Telecommunications (MIT) portal within 90 days of bylaw adoption.',
-    faq_a7: 'The law entered into force on October 31, 2025. The Article 54 deadline for adopting the implementing bylaws expired on 31.10.2026; three bylaws have been adopted so far (Jul 2026, 28 Oct 2026, 18 Dec 2026), others are pending. After all bylaws are adopted: 90 days to register, April 2027 for ICT Security Act, annual compliance checks.',
+    faq_a6: 'Registration is done via the Ministry of Information and Telecommunications (MIT) portal within 90 days of the Ministry rulebook on the content and structure of the Evidencija (Art. 9, paras. 4–5 ZIB), or 90 days from putting the ICT system into operation.',
+    faq_a7: 'The law entered into force on October 31, 2025. The Article 54 deadline for adopting the implementing bylaws expired on 31.10.2026; three bylaws have been adopted so far (Jul 2026, 28 Oct 2026, 18 Dec 2026), others are pending. Registration: 90 days from the Evidencija rulebook (Art. 9, paras. 4–5), or 90 days from putting the ICT system into operation; April 2027 for ICT Security Act; annual compliance checks.',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Why is Serbia harmonizing its law with EU NIS2?',
     faq_a8: 'Serbia has been an EU candidate country since 2012 and is obliged to align its legislation with the EU <em>acquis communautaire</em>. Additionally, Serbia is a member of the Energy Community and other international bodies requiring alignment with EU regulations. The NIS2 Directive (EU 2022/2555) replaces the earlier NIS Directive from 2016, introducing broader sector scope, mandatory risk management, 24-hour incident reporting, and higher penalties. ZIB 2025 is Serbia\'s equivalent — entered into force on October 31, 2025, and applies from January 1, 2027.',
