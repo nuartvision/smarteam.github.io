@@ -551,7 +551,7 @@
     <h4 style="color:var(--accent);font-size:14px;font-weight:600;margin:16px 0 8px">📜 Opšti podzakonski akti (primenjuju se na sve sektore)</h4>
     <div style="background:rgba(255,107,53,0.06);border-left:3px solid var(--accent);padding:10px 14px;margin:0 0 12px;font-size:13px;line-height:1.8" id="res-opsti-akti">
       <strong>Uredbe:</strong><br>
-      • Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja — SG 129/2026 (18.12.2026), tekst još nije objavljen<br>
+      • <a href="http://demo.paragraf.rs/demo/combined/Old/t/t2026_12/SG_129_2026_001.htm" target="_blank" rel="noopener">Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja</a> — SG 129/2026 (18.12.2026), na snazi od 26.12.2026; tekst u besplatnom ogledalu paragraf.rs<br>
       • <a href="https://www.ratel.rs/storage/upload/2024/09/Uredba%20o%20utvr%C4%91ivanju%20Liste%20delatnosti%20u%20oblastima%20u%20kojima%20se%20obavljaju%20delatnosti%20od%20op%C5%A1teg%20interesa%20i%20u%20kojima%20se%20koriste%20informaciono-komunikacioni%20sistemi%20od%20posebnog%20zna%C4%8Daja.pdf" target="_blank" rel="noopener">Uredba o Listi delatnosti</a> — SG 94/2019<br>
       • <a href="https://pravno-informacioni-sistem.rs/SlGlasnikPortal/eli/rep/sgrs/vlada/uredba/2016/94/1/" target="_blank" rel="noopener">Uredba o bližem sadržaju akta o bezbednosti IKT sistema</a> — SG 94/2016<br>
       • <a href="https://www.ratel.rs/storage/upload/2024/09/Uredba%20-%20Mere%20zastite%20IKT%20sistema%20od%20posebnog%20znacaja%20(2).pdf" target="_blank" rel="noopener">Uredba o bližem uređenju mera zaštite IKT sistema</a> — SG 94/2016<br>
@@ -672,7 +672,7 @@
       </li>
     </ul>
 
-    <p style="color:var(--text-dim);font-size:12px;margin-top:12px;line-height:1.5" data-i18n="res_sectoral_note">📌 Napomena: Tri podzakonska akta su već doneta — Pravilnik o metodologiji procene rizika (SG 63/2026), Pravilnik o evidenciji posebnih centara (SG 103/2026, na snazi od 05.11.2026, zamenjuje SG 37/2020) i Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (SG 129/2026, 18.12.2026; tekst još nije objavljen); ostali se očekuju, a do tada za nezamenjene oblasti važe postojeći propisi (član 57 ZIB). NBS već ima sopstvene propise o IS standardima za finansijske institucije (5 odluka sa direktnim PDF linkovima iznad). Za ostale sektore specifični zahtevi tek slede — krovni opšti propisi (Lista delatnosti, mere zaštite, incident procedure) važe dok se ne zamene.</p>
+    <p style="color:var(--text-dim);font-size:12px;margin-top:12px;line-height:1.5" data-i18n="res_sectoral_note">📌 Napomena: Tri podzakonska akta su već doneta — Pravilnik o metodologiji procene rizika (SG 63/2026), Pravilnik o evidenciji posebnih centara (SG 103/2026, na snazi od 05.11.2026, zamenjuje SG 37/2020) i Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (SG 129/2026, 18.12.2026, na snazi od 26.12.2026; tekst objavljen u ogledalu paragraf.rs); ostali se očekuju, a do tada za nezamenjene oblasti važe postojeći propisi (član 57 ZIB). NBS već ima sopstvene propise o IS standardima za finansijske institucije (5 odluka sa direktnim PDF linkovima iznad). Za ostale sektore specifični zahtevi tek slede — krovni opšti propisi (Lista delatnosti, mere zaštite, incident procedure) važe dok se ne zamene.</p>
   </div>
 
   <div class="res-section" id="res-inc">
@@ -871,6 +871,13 @@
     </div>
   </div>
 
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)" data-i18n="faq_q9">Kako se određuje ko je operator IKT sistema od posebnog značaja?</div>
+    <div class="faq-a">
+      <p data-i18n="faq_a9">Uredba (SG 129/2026, na snazi od 26.12.2026) utvrđuje opšte i sektorske kriterijume. Opšti kriterijum za prioritetni operator: više od 250 zaposlenih ILI poslovni prihod veći od 40 miliona evra ILI ukupna aktiva veća od 20 miliona evra (po poslednjem godišnjem finansijskom izveštaju); nezavisno od pragova — kvalifikovane usluge od poverenja, DNS usluge, registar domena najvišeg nivoa, operater kritične infrastrukture, a državni organi i nosioci javnih ovlašćenja uvek. Za važni operator: više od 50 zaposlenih ILI prihod veći od 8 miliona evra ILI aktiva veća od 4 miliona evra. Sektorski kriterijumi (Prilog 1) primenjuju se samo ako opšti nisu ispunjeni; ministarstvo može operatora odrediti i po čl. 6 (jedini pružalac, sistemski rizik).</p>
+    </div>
+  </div>
+
 </div>
 
 </div> <!-- container -->
@@ -1001,7 +1008,7 @@ const LANG = {
     res_sectoral_intro: 'ZIB 2025 (član 5) deli operatore na PRIORITETNE i VAŽNE u zavisnosti od sektora. Ispod su nadležni organi i postojeći propisi po sektorima:',
     res_sectoral_priority_title: '🔴 PRIORITETNI IKT sistemi (essential)',
     res_sectoral_important_title: '🟠 VAŽNI IKT sistemi (important)',
-    res_sectoral_note: '📌 Napomena: Tri podzakonska akta su već doneta — Pravilnik o metodologiji procene rizika (SG 63/2026), Pravilnik o evidenciji posebnih centara (SG 103/2026, na snazi od 05.11.2026, zamenjuje SG 37/2020) i Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (SG 129/2026, 18.12.2026; tekst još nije objavljen); ostali se očekuju, a do tada za nezamenjene oblasti važe postojeći propisi (član 57 ZIB). NBS već ima sopstvene propise o IS standardima za finansijske institucije (5 odluka sa direktnim PDF linkovima iznad). Za ostale sektore specifični zahtevi tek slede — krovni opšti propisi (Lista delatnosti, mere zaštite, incident procedure) važe dok se ne zamene.',
+    res_sectoral_note: '📌 Napomena: Tri podzakonska akta su već doneta — Pravilnik o metodologiji procene rizika (SG 63/2026), Pravilnik o evidenciji posebnih centara (SG 103/2026, na snazi od 05.11.2026, zamenjuje SG 37/2020) i Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (SG 129/2026, 18.12.2026, na snazi od 26.12.2026; tekst objavljen u ogledalu paragraf.rs); ostali se očekuju, a do tada za nezamenjene oblasti važe postojeći propisi (član 57 ZIB). NBS već ima sopstvene propise o IS standardima za finansijske institucije (5 odluka sa direktnim PDF linkovima iznad). Za ostale sektore specifični zahtevi tek slede — krovni opšti propisi (Lista delatnosti, mere zaštite, incident procedure) važe dok se ne zamene.',
     cert_transition_note: '⏳ Prelazna obaveza (čl. 13–14 Pravilnika, SG 103/2026): već registrovanim posebnim CERT-ovima Nacionalni CERT upućuje zahtev za dopunu podataka — rok 30–90 dana; u slučaju neizvršenja sledi dodatnih 15 dana i provera usklađenosti.',
     res_fines_title: 'Kazne i rokovi',
     res_fines_summary: 'PRIORITY operatori: do 2,000,000 RSD (~€17,000) za pravna lica. IMPORTANT operatori: do 1,000,000 RSD (~€8,500). Odgovorna lica: do 50,000 RSD (~€425) + zabrana obavljanja funkcije.',
@@ -1032,6 +1039,9 @@ dc_h_objekat: 'Objekat',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Zašto Srbija harmonizuje svoj zakon sa EU NIS2?',
     faq_a8: 'Srbija je od 2012. godine kandidat za članstvo u Evropskoj uniji i obavezna je da usklađuje svoje zakonodavstvo sa EU pravnim tekovinama (<em>acquis communautaire</em>). Pored toga, Srbija je članica Energetske zajednice i drugih međunarodnih tela koja zahtevaju usklađivanje sa EU regulativom. NIS2 direktiva (EU 2022/2555) zamenjuje raniju NIS direktivu iz 2016. godine. ZIB 2025 je srpski ekvivalent ove direktive — stupio je na snagu 31. oktobra 2025. i primenjuje se od 1. januara 2027.',
+    // FAQ Q9 — Operator determination criteria (SG 129/2026)
+    faq_q9: 'Kako se određuje ko je operator IKT sistema od posebnog značaja?',
+    faq_a9: 'Uredba (SG 129/2026, na snazi od 26.12.2026) utvrđuje opšte i sektorske kriterijume. Opšti kriterijum za prioritetni operator: više od 250 zaposlenih ILI poslovni prihod veći od 40 miliona evra ILI ukupna aktiva veća od 20 miliona evra (po poslednjem godišnjem finansijskom izveštaju); nezavisno od pragova — kvalifikovane usluge od poverenja, DNS usluge, registar domena najvišeg nivoa, operater kritične infrastrukture, a državni organi i nosioci javnih ovlašćenja uvek. Za važni operator: više od 50 zaposlenih ILI prihod veći od 8 miliona evra ILI aktiva veća od 4 miliona evra. Sektorski kriterijumi (Prilog 1) primenjuju se samo ako opšti nisu ispunjeni; ministarstvo može operatora odrediti i po čl. 6 (jedini pružalac, sistemski rizik).',
   },
   "sr-c": {
     res_sec_measures: '28 мера заштите — Уредба о мерама заштите ИКТ система',
@@ -1152,7 +1162,7 @@ dc_h_objekat: 'Objekat',
     res_sectoral_intro: 'ZIB 2025 (члан 5) дели операторе на ПРИОРИТЕТНЕ и ВАЖНЕ у зависности од сектора. Испод су надлежни органи и постојећи прописи по секторима:',
     res_sectoral_priority_title: '🔴 ПРИОРИТЕТНИ IKT системи (essential)',
     res_sectoral_important_title: '🟠 ВАЖНИ IKT системи (important)',
-    res_sectoral_note: '📌 Напомена: Три подзаконска акта су већ донета — Правилник о методологији процене ризика (СГ 63/2026), Правилник о евиденцији посебних центара (СГ 103/2026, на снази од 05.11.2026, замењује СГ 37/2020) и Уредба о условима, општим и секторским критеријумима за одређивање оператора информационо-комуникационих система од посебног значаја (СГ 129/2026, 18.12.2026; текст још није објављен); остали се очекују, а до тада за незамењене области важе постојећи прописи (члан 57 ZIB). НБС већ има сопствене прописе о ИС стандардима за финансијске институције (5 одлука са директним PDF линковима изнад). За остале секторе специфични захтеви тек следе — кровни општи прописи (Листа делатности, мере заштите, процедуре пријаве инцидената) важе док се не замене.',
+    res_sectoral_note: '📌 Напомена: Три подзаконска акта су већ донета — Правилник о методологији процене ризика (СГ 63/2026), Правилник о евиденцији посебних центара (СГ 103/2026, на снази од 05.11.2026, замењује СГ 37/2020) и Уредба о условима, општим и секторским критеријумима за одређивање оператора информационо-комуникационих система од посебног значаја (СГ 129/2026, 18.12.2026, на снази од 26.12.2026; текст објављен у огледалу paragraf.rs); остали се очекују, а до тада за незамењене области важе постојећи прописи (члан 57 ZIB). НБС већ има сопствене прописе о ИС стандардима за финансијске институције (5 одлука са директним PDF линковима изнад). За остале секторе специфични захтеви тек следе — кровни општи прописи (Листа делатности, мере заштите, процедуре пријаве инцидената) важе док се не замене.',
     cert_transition_note: '⏳ Прелазна обавеза (чл. 13–14 Правилника, СГ 103/2026): већ регистрованим посебним ЦЕРТ-овима Национални ЦЕРТ упућује захтев за допуну података — рок 30–90 дана; у случају неизвршења следи додатних 15 дана и провера усклађености.',
     res_fines_title: 'Казне и рокови',
     res_fines_summary: 'PRIORITY оператори: до 2,000,000 RSD (~€17,000) за правна лица. IMPORTANT оператори: до 1,000,000 RSD (~€8,500). Одговорна лица: до 50,000 RSD (~€425) + забрана обављања функције.',
@@ -1182,6 +1192,9 @@ dc_h_objekat: 'Објекат',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Зашто Србија хармонизује свој закон са ЕУ NIS2?',
     faq_a8: 'Србија је од 2012. године кандидат за чланство у Европској унији и обавезна је да усклађује своје законодавство са ЕУ правним тековинама (<em>acquis communautaire</em>). Поред тога, Србија је чланица Енергетске заједнице и других међународних тела која захтевају усклађивање са ЕУ регулативом. NIS2 директива (ЕУ 2022/2555) замењује ранију NIS директиву из 2016. године. ZIB 2025 је српски еквивалент ове директиве — ступио је на снагу 31. октобра 2025. и примењује се од 1. јануара 2027.',
+    // FAQ Q9 — Operator determination criteria (SG 129/2026)
+    faq_q9: 'Како се одређује ко је оператор ИКТ система од посебног значаја?',
+    faq_a9: 'Уредба (СГ 129/2026, на снази од 26.12.2026) утврђује опште и секторске критеријуме. Општи критеријум за приоритетни оператор: више од 250 запослених ИЛИ пословни приход већи од 40 милиона евра ИЛИ укупна актива већа од 20 милиона евра (по последњем годишњем финансијском извештају); независно од прагова — квалификоване услуге од поверења, DNS услуге, регистар домена највишег нивоа, оператер критичне инфраструктуре, а државни органи и носиоци јавних овлашћења увек. За важни оператор: више од 50 запослених ИЛИ приход већи од 8 милиона евра ИЛИ актива већа од 4 милиона евра. Секторски критеријуми (Прилог 1) примењују се само ако општи нису испуњени; министарство може оператера одредити и по чл. 6 (једини пружалац, системски ризик).',
    },
   ru: {
     res_sec_measures: '28 мер защиты — Постановление о мерах защиты ИКТ-систем',
@@ -1281,7 +1294,7 @@ dc_h_objekat: 'Објекат',
     res_sectoral_intro: 'ZIB 2025 (статья 5) делит операторов на ПРИОРИТЕТНЫХ и ВАЖНЫХ в зависимости от сектора. Ниже указаны ответственные органы и существующие нормативы по секторам:',
     res_sectoral_priority_title: '🔴 ПРИОРИТЕТНЫЕ IKT системы (essential)',
     res_sectoral_important_title: '🟠 ВАЖНЫЕ IKT системы (important)',
-    res_sectoral_note: '📌 Примечание: Три подзаконных акта уже приняты — Правилник о методологии оценки рисков (СГ 63/2026), Правилник о реестре особых центров (СГ 103/2026, в силе с 05.11.2026, заменяет СГ 37/2020) и Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (СГ 129/2026, 18.12.2026; текст ещё не опубликован); остальные ожидаются, а до этого для незаменённых областей действуют существующие нормы (статья 57 ZIB). НБС уже имеет собственные нормативы по ИБ для финансовых организаций (5 решений с прямыми PDF-ссылками выше). Для остальных секторов конкретные требования ещё последуют — общие нормативные акты (Перечень видов деятельности, меры защиты, порядок сообщения об инцидентах) остаются в силе до замены.',
+    res_sectoral_note: '📌 Примечание: Три подзаконных акта уже приняты — Правилник о методологии оценки рисков (СГ 63/2026), Правилник о реестре особых центров (СГ 103/2026, в силе с 05.11.2026, заменяет СГ 37/2020) и Uredba o uslovima, opštim i sektorskim kriterijumima za određivanje operatora informaciono-komunikacionih sistema od posebnog značaja (СГ 129/2026, 18.12.2026, в силе с 26.12.2026; текст опубликован в зеркале paragraf.rs); остальные ожидаются, а до этого для незаменённых областей действуют существующие нормы (статья 57 ZIB). НБС уже имеет собственные нормативы по ИБ для финансовых организаций (5 решений с прямыми PDF-ссылками выше). Для остальных секторов конкретные требования ещё последуют — общие нормативные акты (Перечень видов деятельности, меры защиты, порядок сообщения об инцидентах) остаются в силе до замены.',
     cert_transition_note: '⏳ Переходная обязанность (ст. 13–14 Правилника, СГ 103/2026): уже зарегистрированным особым CERT-ам Национальный CERT направляет запрос на дополнение данных — срок 30–90 дней; при неисполнении — ещё 15 дней и проверка соответствия.',
     res_fines_title: 'Штрафы и сроки',
     res_fines_summary: 'PRIORITY: до 2,000,000 RSD (~€17,000) для юрлиц. IMPORTANT: до 1,000,000 RSD (~€8,500). Должностные лица: до 50,000 RSD (~€425) + запрет на управление.',
@@ -1311,6 +1324,9 @@ dc_h_objekat: 'Объект',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Почему Сербия гармонизирует свой закон с EU NIS2?',
     faq_a8: 'Сербия является кандидатом на вступление в ЕС с 2012 года и обязана гармонизировать своё законодательство с правовыми нормами ЕС (<em>acquis communautaire</em>). Кроме того, Сербия — член Энергетического сообщества (Energy Community) и других международных организаций, требующих соответствия нормам ЕС. Директива NIS2 (EU 2022/2555) заменяет предыдущую директиву NIS от 2016 года. ZIB 2025 — сербский эквивалент этой директивы: вступил в силу 31 октября 2025 года, применяется с 1 января 2027 года.',
+    // FAQ Q9 — Operator determination criteria (SG 129/2026)
+    faq_q9: 'Как определяется, кто является оператором ИКТ-систем особого значения?',
+    faq_a9: 'Уредба (СГ 129/2026, в силе с 26.12.2026) устанавливает общие и секторские критерии. Общий критерий для приоритетного оператора: более 250 сотрудников ИЛИ выручка свыше 40 млн евро ИЛИ совокупные активы свыше 20 млн евро (по последней годовой финотчётности); независимо от порогов — квалифицированные услуги доверия, DNS-услуги, реестр доменов верхнего уровня, оператор критической инфраструктуры, а госорганы и носители публичных полномочий — всегда. Для важного оператора: более 50 сотрудников ИЛИ выручка свыше 8 млн евро ИЛИ активы свыше 4 млн евро. Секторские критерии (Приложение 1) применяются, только если общие не выполнены; министерство может назначить оператора и по ст. 6 (единственный поставщик, системный риск).',
   },
   en: {
     res_sec_measures: '28 security measures — Regulation on security measures for ICT systems',
@@ -1410,7 +1426,7 @@ dc_h_objekat: 'Объект',
     res_sectoral_intro: 'ZIB 2025 (Article 5) classifies operators as PRIORITY or IMPORTANT based on their sector. Below are the responsible authorities and existing regulations per sector:',
     res_sectoral_priority_title: '🔴 PRIORITY ICT systems (essential)',
     res_sectoral_important_title: '🟠 IMPORTANT ICT systems (important)',
-    res_sectoral_note: '📌 Note: Three ZIB 2025 implementing bylaws have been adopted — the Risk Assessment Methodology Rulebook (OG 63/2026), the Special CERT Register Rulebook (OG 103/2026, in force 05.11.2026, replaces OG 37/2020) and the Regulation on the conditions, general and sectoral criteria for designating operators of information and communication systems of special importance (OG 129/2026, 18.12.2026; text not yet published); others are pending, and existing regulations remain in effect for areas not yet replaced (Art. 57 ZIB). NBS already has its own IS standards for financial institutions (5 decisions with direct PDF links above). For other sectors, specific requirements are forthcoming — the overarching general regulations (List of Activities, Security Measures, Incident Reporting Procedure) remain valid until replaced.',
+    res_sectoral_note: '📌 Note: Three ZIB 2025 implementing bylaws have been adopted — the Risk Assessment Methodology Rulebook (OG 63/2026), the Special CERT Register Rulebook (OG 103/2026, in force 05.11.2026, replaces OG 37/2020) and the Regulation on the conditions, general and sectoral criteria for designating operators of information and communication systems of special importance (OG 129/2026, 18.12.2026, in force from 26.12.2026; text available in the paragraf.rs mirror); others are pending, and existing regulations remain in effect for areas not yet replaced (Art. 57 ZIB). NBS already has its own IS standards for financial institutions (5 decisions with direct PDF links above). For other sectors, specific requirements are forthcoming — the overarching general regulations (List of Activities, Security Measures, Incident Reporting Procedure) remain valid until replaced.',
     cert_transition_note: '⏳ Transitional obligation (Art. 13–14 of the Rulebook, OG 103/2026): National CERT sends already registered special CERTs a request to supplement their data — deadline 30–90 days; failure adds 15 days and a compliance review.',
     res_fines_title: 'Penalties & Deadlines',
     res_fines_summary: 'PRIORITY operators: up to 2,000,000 RSD (~€17,000) for legal entities. IMPORTANT operators: up to 1,000,000 RSD (~€8,500). Officials: up to 50,000 RSD (~€425) + potential management ban.',
@@ -1440,6 +1456,9 @@ dc_h_objekat: 'Facility',
     // FAQ Q8 — NIS2 harmonization
     faq_q8: 'Why is Serbia harmonizing its law with EU NIS2?',
     faq_a8: 'Serbia has been an EU candidate country since 2012 and is obliged to align its legislation with the EU <em>acquis communautaire</em>. Additionally, Serbia is a member of the Energy Community and other international bodies requiring alignment with EU regulations. The NIS2 Directive (EU 2022/2555) replaces the earlier NIS Directive from 2016, introducing broader sector scope, mandatory risk management, 24-hour incident reporting, and higher penalties. ZIB 2025 is Serbia\'s equivalent — entered into force on October 31, 2025, and applies from January 1, 2027.',
+    // FAQ Q9 — Operator determination criteria (SG 129/2026)
+    faq_q9: 'How is an operator of ICT systems of special importance determined?',
+    faq_a9: 'The Regulation (OG 129/2026, in force from 26.12.2026) sets general and sectoral criteria. General criterion for a priority operator: more than 250 employees OR revenue above EUR 40 million OR total assets above EUR 20 million (latest annual financial statement); regardless of thresholds — qualified trust services, DNS services, a top-level domain registry, a critical infrastructure operator, and state bodies always. For an important operator: more than 50 employees OR revenue above EUR 8 million OR assets above EUR 4 million. Sectoral criteria (Annex 1) apply only if the general ones are not met; the ministry may also designate an operator under Art. 6 (sole provider, systemic risk).',
   },
 };
 const SECTORS_PRIORITY = ['energy','transport','banking','health','water','gov','ict','digital'];
